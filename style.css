@@ -1,0 +1,780 @@
+@import url('https://googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+        
+}
+
+body {
+    background-image: url('bg.jpg');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.content-box {
+  text-align: center;      
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;               
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  margin: 0 auto;
+  color: rgb(91, 131, 204);
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;  
+  gap: 15px;                
+  margin-top: 20px;
+}
+
+button {
+  padding: 0.1em 0.25em;
+  width: 107px;
+  background-color: #5e5e5e;
+  border: 0.08em solid #fff;
+  border-radius: 0.3em;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: 'Playfair Display', serif;
+}
+
+button span {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  bottom: 0.4em;
+  width: 8.25em;
+  height: 2.5em;
+  background-color: #5d98e4;
+  border-radius: 0.2em;
+  font-size: 12px;
+  color: #fff;
+  border: 0.08em solid #fff;
+  box-shadow: 0 0.4em 0.1em 0.019em #dadada;
+  margin: 0 auto;
+}
+
+button span:hover {
+  transition: all 0.5s;
+  transform: translate(0, 0.4em);
+  box-shadow: 0 0 0 0 #fff;
+}
+
+button span:not(hover) {
+  transition: all 1s;
+}
+
+.content-box p {
+  font-family: 'Playfair Display', serif;
+}
+
+.title-main {
+  font-family: 'Playfair Display', serif;
+}
+
+
+.title-cursive {
+  font-family: 'Playfair Display', serif;
+}
+
+/* --- PAGE 2 SPECIFIC STYLING --- */
+
+.page2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    background-color: #800e0e; /* Optional: Solid deep wine red if you aren't using bg.jpg here */
+}
+
+/* Sticker formatting */
+.sad-sticker {
+    width: 120px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+/* Matches the casual, lowercase text in your reference image */
+.error-text {
+    font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #f7e1d7; /* Creamy light text color */
+    margin-bottom: 25px;
+}
+
+/* Strip default link styling from around the button */
+.btn-link {
+    text-decoration: none;
+}
+
+/* Custom coloring for the GO BACK 3D Button to match the original image's look */
+button.back-btn {
+    padding: 0.1em 0.25em;
+    width: 13em;
+    height: 4.2em;
+    background-color: #f7e1d7;    /* Cream base */
+    border: 0.08em solid #4a3b32; /* Charcoal border */
+    border-radius: 0.3em;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+button.back-btn span {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom: 0.4em;
+    width: 8.25em;
+    height: 2.5em;
+    background-color: #f7e1d7;    /* Cream inner container */
+    border-radius: 0.2em;
+    font-size: 1.5em;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #4a3b32;               /* Deep charcoal text */
+    border: 0.08em solid #4a3b32; 
+    box-shadow: 0 0.4em 0.1em 0.019em #4a3b32; /* Charcoal bottom shadow drop */
+}
+
+button.back-btn span:hover {
+    transition: all 0.5s;
+    transform: translate(0, 0.4em);
+    box-shadow: 0 0 0 0 #4a3b32;
+    background-color: #eed6c6; /* Darkens slightly on hover for visual feedback */
+}
+
+button.back-btn span:not(:hover) {
+    transition: all 1s;
+}
+
+.error-box {
+  text-align: center;      
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  width: 90%;               
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  margin: 0 auto;
+  color: rgb(91, 131, 204);
+}
+
+
+/* --- PAGE 3 SPECIFIC STYLING --- */
+
+.page3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* Sticker formatting */
+.happy-sticker {
+    width: 110px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* Matches the energetic uppercase text in your image */
+.success-text {
+    font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: rgb(91, 131, 204); /* Cream color */
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Custom coloring for the PROCEED 3D Button */
+button.proceed-btn {
+    padding: 0.1em 0.25em;
+    width: 13em;
+    height: 4.2em;
+    background-color: #f7e1d7;    
+    border: 0.08em solid #4a3b32; 
+    border-radius: 0.3em;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+button.proceed-btn span {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom: 0.4em;
+    width: 8.25em;
+    height: 2.5em;
+    background-color: #f7e1d7;    /* Cream top element */
+    border-radius: 0.2em;
+    font-size: 1.5em;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #4a3b32;               /* Charcoal text */
+    border: 0.08em solid #4a3b32; 
+    box-shadow: 0 0.4em 0.1em 0.019em #4a3b32; /* 3D layer shadow */
+}
+
+button.proceed-btn span:hover {
+    transition: all 0.5s;
+    transform: translate(0, 0.4em);
+    box-shadow: 0 0 0 0 #4a3b32;
+    background-color: #eed6c6; /* Soft visual feedback shading on press */
+}
+
+button.proceed-btn span:not(:hover) {
+    transition: all 1s;
+}
+
+/* --- PAGE 4: HEART SELECTION STYLING --- */
+
+.page4 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+}
+
+.gift-selection-container {
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Main title - Casual & thick script font matching your image */
+.gift-title {
+    font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
+    font-size: 2.6rem;
+    font-weight: 700;
+    color: #f7e1d7; /* Cream light color */
+    margin-bottom: 8px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Subtitle instruction text */
+.gift-subtitle {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #f7e1d7;
+    letter-spacing: 2px;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+/* Grid Layout for the 4 Cards */
+.cards-grid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* Wraps cleanly on narrow/mobile screen displays */
+    gap: 20px;
+    width: 100%;
+}
+
+/* Custom dimensions and cream color for each selection card */
+.heart-card {
+    background-color: #e6d3be; /* Soft warm cream-tan matching your reference image */
+    width: 140px;
+    height: 220px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+}
+
+/* Elegant bounce effect when she hovers over a choice */
+.heart-card:hover {
+    transform: translateY(-12px) scale(1.03);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    background-color: #ebdccb; /* Slight highlight illumination tint on focus */
+}
+
+/* Image sizing for your pixel hearts inside the cards */
+.pixel-heart {
+    width: 85px;
+    height: auto;
+    image-rendering: pixelated; /* Keeps pixel art crisp on all modern screen types */
+    transition: transform 0.3s ease;
+}
+
+.heart-card:hover .pixel-heart {
+    transform: scale(1.1); /* Gentle heartbeat swell animation aspect on pointer enter */
+}
+
+/* Responsive tuning for small mobile configurations */
+@media (max-width: 600px) {
+    .heart-card {
+        width: 110px;
+        height: 180px;
+        border-radius: 15px;
+    }
+    .pixel-heart {
+        width: 65px;
+    }
+    .gift-title {
+        font-size: 2rem;
+    }
+}
+
+
+/* --- PAGE 5: SCRAPBOOK RECOLLECTIONS --- */
+
+.scrapbook-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    min-height: 100vh;
+    width: 100%;
+    padding: 40px;
+    position: relative;
+}
+
+/* Wavy-edged card style using CSS mask or border-radius trickery */
+.main-wavy-card { /* Match the warm cream-tan */
+    padding: 30px;
+    width: 290px;
+    height: 450px;
+    position: relative;
+    border-radius: 40px; /* Base shape */
+    /* Simulates a playful scalloped craft edge */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2); 
+    backdrop-filter: blur(10px);
+}
+
+.card-title {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.8rem;
+    color: #4a1212; /* Deep wine red text */
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* General Polaroid Styling */
+.polaroid {
+    background: #fff;
+    padding: 10px 10px 25px 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    border-radius: 2px;
+    display: inline-block;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.polaroid img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+.polaroid-heart {
+    font-size: 0.9rem;
+    margin-top: 8px;
+}
+
+/* Profiles Layout position inside Left Card */
+.profile-polaroids {
+    position: relative;
+    height: 320px;
+}
+
+.profile-guy {
+    width: 140px;
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    transform: rotate(-8deg);
+}
+
+.profile-girl {
+    width: 150px;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    transform: rotate(6deg);
+    z-index: 2;
+}
+
+/* Decorative Assets */
+.deco-heart {
+    position: absolute;
+    right: 40px;
+    top: 110px;
+    font-size: 2.5rem;
+    transform: rotate(-15deg);
+    opacity: 0.8;
+}
+
+/* Right Column Layout */
+.memory-section {
+    max-width: 500px;
+    position: relative;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Monsieur La Doulaise', cursive;
+    color: #4d647e; /* Soft contrast header overlay */
+    margin-bottom: 25px;
+}
+
+/* 2x2 Polaroid Layout */
+.memory-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.memory-gallery .polaroid {
+    width: 100%;
+    max-width: 180px;
+}
+
+/* Individual Polaroid Scatter Angles */
+.mem-1 { transform: rotate(-5deg); }
+.mem-2 { transform: rotate(4deg); }
+.mem-3 { transform: rotate(6deg); }
+.mem-4 { transform: rotate(-4deg); }
+
+/* Circle Navigation Button on Right Edge */
+.nav-next-btn {
+    position: absolute;
+    right: -60px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 50px;
+    height: 50px;
+    border: 2px solid #f7e1d7;
+    background: transparent;
+    color: #f7e1d7;
+    font-size: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.nav-next-btn:hover {
+    background: rgba(247, 225, 215, 0.2);
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* Responsive adjustment for Mobile screens */
+@media (max-width: 900px) {
+    .scrapbook-page {
+        flex-direction: column;
+        padding: 20px;
+    }
+    .nav-next-btn {
+        position: relative;
+        right: 0;
+        top: 0;
+        margin: 30px auto 0 auto;
+        transform: none;
+    }
+    .nav-next-btn:hover {
+        transform: scale(1.1);
+    }
+}
+
+
+/* --- PAGE 6: PURPLE HEART - MUSIC PLAYER --- */
+
+.music-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    padding: 20px;
+    position: relative;
+    box-sizing: border-box;
+}
+
+.music-card-container {
+    text-align: center;
+    width: 100%;
+    max-width: 680px; /* Aligns cleanly with standard widescreen player frames */
+}
+
+/* Playful, thick uppercase header style matching your image */
+.music-title {
+    font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #345688; /* Cream light color */
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    text-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Widescreen 16:9 Aspect Ratio Container for Responsive Video Adjustments */
+.video-wrapper {
+    position: relative;
+    padding-bottom: 56.25%; /* 16:9 ratio */
+    height: 0;
+    overflow: hidden;
+    border: 6px solid rgba(255, 255, 255, 0.15); /* Sleek container border accent */
+    border-radius: 8px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* Floating Mixtape Circle Navigation Style buttons */
+.music-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 2px solid rgba(247, 225, 215, 0.4);
+    background-color: rgba(74, 18, 18, 0.4); /* Subtle transparent tint matching the bg tone */
+    color: #f7e1d7;
+    font-size: 1.4rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.2s, transform 0.2s, border-color 0.2s;
+    z-index: 10;
+}
+
+.btn-left {
+    left: 30px;
+}
+
+.btn-right {
+    right: 30px;
+}
+
+.music-nav-btn:hover {
+    background-color: rgba(247, 225, 215, 0.25);
+    border-color: #f7e1d7;
+    transform: translateY(-50%) scale(1.1);
+}
+
+
+
+/* Mobile responsive stacked structural fallback layout styling */
+@media (max-width: 768px) {
+    .music-page {
+        flex-direction: column;
+        justify-content: center;
+        padding-top: 60px;
+    }
+    
+    .music-title {
+        font-size: 1.3rem;
+        margin-bottom: 15px;
+    }
+
+    .music-nav-btn {
+        position: fixed;
+        top: auto;
+        bottom: 30px;
+        transform: none;
+    }
+    
+    .btn-left {
+        left: 40px;
+    }
+    
+    .btn-right {
+        right: 40px;
+    }
+
+    .music-nav-btn:hover {
+        transform: scale(1.1);
+    }
+}
+
+/* --- PAGE 7: PINK HEART - INSET LAYER BACKDROP --- */
+
+.flower-page {
+    display: flex;
+    justify-content: center;
+    /* Aligned slightly toward top center view space to clear room for the large flowers below */
+    align-items: flex-start; 
+    padding-top: 15vh;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    box-sizing: border-box;
+    background-color: #ffb7c5; /* Solid pink page backdrop canvas color */
+    
+    /* Crucial: Allows click events to pass straight through the text layer box container 
+       so you can still click and drag your 3D bouquet directly behind it! */
+    pointer-events: none; 
+}
+
+.flower-card-container {
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    z-index: 10; /* Keeps heading on top layer views */
+}
+
+.flower-title {
+    font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
+    font-size: 1.7rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+    text-shadow: 0px 4px 10px rgba(0, 0, 0, 0.12);
+    text-transform: uppercase;
+    
+}
+
+/* 🛠️ THE INSET BACKGROUND CONTAINER SOLUTION */
+#threejs-container {
+    position: fixed;
+    /* Inset sets top, right, bottom, left to 0 instantly filling up the display window */
+    inset: 0; 
+    z-index: 1; /* Pushed into background space behind texts and buttons */
+    background: transparent;
+    pointer-events: auto; /* Forces interactive rotation tracking capabilities here */
+}
+
+#threejs-container canvas {
+    width: 100% !important;
+    height: 100% !important;
+    display: block;
+    outline: none;
+}
+
+/* Floating Navigation Buttons Frame Anchors Overlay Layer Adjustment rules */
+.music-nav-btn {
+    position: fixed;
+    top: 50%;
+    width: 48px;
+    height: 48px;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+    font-size: 1.4rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.2s, transform 0.2s;
+    z-index: 999;
+    pointer-events: auto; /* Re-enables clicking navigation arrows independently */
+}
+
+.btn-left { left: 30px; }
+.btn-right { right: 30px; }
+
+.music-nav-btn:hover {
+    background-color: rgba(255, 255, 255, 0.4);
+    transform: translateY(-50%) scale(1.1);
+}
+
+@media (max-width: 600px) {
+    .flower-page { padding-top: 10vh; }
+    .flower-title { font-size: 1.4rem; }
+    .music-nav-btn {
+        bottom: 30px;
+        top: auto;
+        transform: none;
+    }
+    .btn-left { left: 40px; }
+    .btn-right { right: 40px; }
+}
+
+
+/* --- BLUE HEART PAGE: SHOOTING STAR CAT THEME --- */
+
+.monthsary-page.blue-theme {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    box-sizing: border-box;
+    padding: 20px;
+    
+    /* 🛠️ Sets your illustration as the full-page background wallpaper */
+    background: url('image_fc78d7.jpg') no-repeat center center;
+    background-size: cover;
+}
+
+/* Centers the message area safely over the illustration */
+.message-card-container {
+    width: 100%;
+    max-width: 360px; /* Matches the exact width configuration of your frame */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 🛠️ Matches the rounded white frame outline exactly from your layout graphic */
+.message-card-box {
+    width: 85%;
+    height: 400px; /* Locks height to sit beautifully right above the cat illustration */
+    background: rgba(255, 255, 255, 0.85); /* Smooth, readable semi-transparent white */
+    border: 4px solid #fceae6; /* Soft border matching the frame tone */
+    border-radius: 28px; /* Smooth rounded corners */
+    padding: 30px 20px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow-y: auto; /* Allows long letters/messages to scroll smoothly if needed */
+    
+    /* Pushes the box slightly upward so it doesn't cover up the cute sitting cat */
+    margin-bottom: 80px; 
+}
+
+/* Typography styles matching your cursive aesthetic */
+.card-heading {
+    font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
+    font-size: 1.5rem;
+    color: #b05a61;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.card-message {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #5c4d4a;
+    margin: 0;
+}
